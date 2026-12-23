@@ -189,3 +189,11 @@ hl.bind("mouse:276", hl.dsp.window.close(), { description = "Close active window
 -- hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 -- hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 -- hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
+
+-- Jarvis-Linux voice assistant
+
+hl.bind(
+	"SUPER + SHIFT + J",
+	hl.dsp.exec_cmd("cd /home/astronaut/Jarvis-Linux && .venv/bin/python agent_v2.py"),
+	{ description = "Activate Jarvis." }
+)

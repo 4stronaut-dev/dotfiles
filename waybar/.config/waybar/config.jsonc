@@ -71,7 +71,8 @@
   },
   "temperature#cpu": {
     "interval": 5,
-    "hwmon-path": "/sys/class/hwmon/hwmon3/temp1_input",
+    "hwmon-by-name": "k10temp",
+    "input-filename": "temp1_input",
     "format": " {icon}{temperatureC}℃",
     "tooltip-format": "System Monitor module/CPU Tempereature",
     "format-icons": ["","","","",""]
@@ -109,7 +110,8 @@
   },
   "temperature#gpu": {
     "interval": 5,
-    "hwmon-path": "/sys/class/hwmon/hwmon2/temp2_input",
+    "hwmon-by-name": "amdgpu",
+    "input-filename": "temp2_input",
     "format": " {icon}{temperatureC}℃",
     "tooltip-format": "System Monitor module/GPU Temperature",
     "format-icons": ["","","","",""]
